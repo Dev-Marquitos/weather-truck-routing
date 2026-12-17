@@ -2,6 +2,8 @@
 
 A React + Django app that compares three truck routes and recommends the safest one for the weather, the load weight and the travel time.
 
+**Live app:** https://weather-truck-routing-taupe.vercel.app
+
 ![The app comparing three routes from Cheyenne to Salt Lake City](docs/screenshot.jpg)
 
 ## What it does
@@ -90,7 +92,7 @@ With more time, I would use a routing engine with truck profiles, add the rest h
 
 ## Deploy
 
-[`vercel.json`](vercel.json) describes one Vercel project with two services on the same domain: the static React app, and the Django API under `/api`. Import the repository in Vercel and deploy. It does not need environment variables.
+[`vercel.json`](vercel.json) describes one Vercel project with two services on the same domain: the static React app, and the Django API under `/api`. Import the repository in Vercel and deploy. It does not need environment variables. This is how the [live app](https://weather-truck-routing-taupe.vercel.app) runs.
 
 ## Credits
 
